@@ -1508,7 +1508,7 @@
       "normalized_value": 6.7,
       "unit": "M",
       "first_fetched_at": "2026-11-28T19:55:20.716Z",
-      "last_fetched_at": "2026-11-28T19:55:20.716Z",
+      "last_fetched_at": "2026-11-29T07:11:51.808Z",
       "reading": {
         "signal_id": "usgs-max-mag-24h",
         "normalized_value": 6.7,
@@ -1516,7 +1516,7 @@
         "source_name": "USGS Earthquake Hazards Program",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
         "source_time": "2026-11-28T13:15:07.475Z",
-        "fetched_at": "2026-11-28T19:55:20.716Z",
+        "fetched_at": "2026-11-29T07:11:51.808Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-11-29"
       }
@@ -1529,7 +1529,7 @@
     "source_name": "USGS Earthquake Hazards Program",
     "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
     "source_time": "2026-11-28T13:15:07.475Z",
-    "fetched_at": "2026-11-28T19:55:20.716Z",
+    "fetched_at": "2026-11-29T07:11:51.808Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-11-29"
   },
@@ -1546,10 +1546,10 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-11-28T19:55:20.716Z",
+    "virtual_now": "2026-11-29T07:11:51.808Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 153
+  "sequence": 154
 }
