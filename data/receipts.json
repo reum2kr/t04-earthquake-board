@@ -934,5 +934,17 @@
       "record_date": "2026-12-01",
       "place": "295 km ESE of Attu Station, Alaska"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-02T10:44:29.727Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-02T06:02:43.034Z",
+      "normalized_value": 5.3,
+      "unit": "M",
+      "record_date": "2026-12-02",
+      "place": "71 km N of Isangel, Vanuatu"
+    }
   }
 ]
