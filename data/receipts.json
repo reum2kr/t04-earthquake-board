@@ -1006,5 +1006,17 @@
       "record_date": "2026-12-08",
       "place": "180 km SE of Hihifo, Tonga"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-08T23:28:38.689Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-08T22:13:51.284Z",
+      "normalized_value": 5.4,
+      "unit": "M",
+      "record_date": "2026-12-09",
+      "place": "262 km SE of Attu Station, Alaska"
+    }
   }
 ]

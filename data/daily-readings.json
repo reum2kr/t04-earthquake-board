@@ -1680,36 +1680,56 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-08"
       }
+    },
+    {
+      "record_id": "t04-usgs-max-mag-24h-2026-12-09",
+      "signal_id": "usgs-max-mag-24h",
+      "record_date": "2026-12-09",
+      "normalized_value": 5.4,
+      "unit": "M",
+      "first_fetched_at": "2026-12-08T23:28:38.689Z",
+      "last_fetched_at": "2026-12-08T23:28:38.689Z",
+      "reading": {
+        "signal_id": "usgs-max-mag-24h",
+        "normalized_value": 5.4,
+        "unit": "M",
+        "source_name": "USGS Earthquake Hazards Program",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+        "source_time": "2026-12-08T22:13:51.284Z",
+        "fetched_at": "2026-12-08T23:28:38.689Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-09"
+      }
     }
   ],
   "current_reading": {
     "signal_id": "usgs-max-mag-24h",
-    "normalized_value": 5,
+    "normalized_value": 5.4,
     "unit": "M",
     "source_name": "USGS Earthquake Hazards Program",
     "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
-    "source_time": "2026-12-08T01:28:51.251Z",
-    "fetched_at": "2026-12-08T01:51:49.969Z",
+    "source_time": "2026-12-08T22:13:51.284Z",
+    "fetched_at": "2026-12-08T23:28:38.689Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-08"
+    "record_date": "2026-12-09"
   },
   "status": {
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 0.5999999999999996,
+  "last_delta": 0.40000000000000036,
   "last_comparison": {
     "state": "comparable",
-    "direction": "decrease",
-    "magnitude": 0.5999999999999996,
+    "direction": "increase",
+    "magnitude": 0.40000000000000036,
     "unit": "M"
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-08T01:51:49.969Z",
+    "virtual_now": "2026-12-08T23:28:38.689Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 166
+  "sequence": 167
 }
