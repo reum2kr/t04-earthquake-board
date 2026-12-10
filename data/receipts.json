@@ -1018,5 +1018,17 @@
       "record_date": "2026-12-09",
       "place": "270 km SE of Attu Station, Alaska"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-10T02:53:48.175Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-09T14:49:05.132Z",
+      "normalized_value": 5.9,
+      "unit": "M",
+      "record_date": "2026-12-10",
+      "place": "western Indian-Antarctic Ridge"
+    }
   }
 ]
