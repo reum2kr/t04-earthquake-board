@@ -1030,5 +1030,17 @@
       "record_date": "2026-12-10",
       "place": "western Indian-Antarctic Ridge"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-11T05:47:08.681Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-11T05:00:44.616Z",
+      "normalized_value": 5.2,
+      "unit": "M",
+      "record_date": "2026-12-11",
+      "place": "8 km NNW of Minto, Alaska"
+    }
   }
 ]
