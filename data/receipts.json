@@ -1054,5 +1054,17 @@
       "record_date": "2026-12-12",
       "place": "238 km W of Adak, Alaska"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-13T04:17:56.688Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-12T11:20:40.920Z",
+      "normalized_value": 5.4,
+      "unit": "M",
+      "record_date": "2026-12-13",
+      "place": "199 km NW of Tobelo, Indonesia"
+    }
   }
 ]
