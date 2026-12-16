@@ -1840,6 +1840,26 @@
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-16"
       }
+    },
+    {
+      "record_id": "t04-usgs-max-mag-24h-2026-12-17",
+      "signal_id": "usgs-max-mag-24h",
+      "record_date": "2026-12-17",
+      "normalized_value": 5.7,
+      "unit": "M",
+      "first_fetched_at": "2026-12-16T20:59:18.820Z",
+      "last_fetched_at": "2026-12-16T20:59:18.820Z",
+      "reading": {
+        "signal_id": "usgs-max-mag-24h",
+        "normalized_value": 5.7,
+        "unit": "M",
+        "source_name": "USGS Earthquake Hazards Program",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+        "source_time": "2026-12-16T01:00:48.563Z",
+        "fetched_at": "2026-12-16T20:59:18.820Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-17"
+      }
     }
   ],
   "current_reading": {
@@ -1849,9 +1869,9 @@
     "source_name": "USGS Earthquake Hazards Program",
     "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
     "source_time": "2026-12-16T01:00:48.563Z",
-    "fetched_at": "2026-12-16T05:52:42.003Z",
+    "fetched_at": "2026-12-16T20:59:18.820Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-16"
+    "record_date": "2026-12-17"
   },
   "status": {
     "freshness": "fresh",
@@ -1866,10 +1886,10 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-16T05:52:42.003Z",
+    "virtual_now": "2026-12-16T20:59:18.820Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 175
+  "sequence": 176
 }
