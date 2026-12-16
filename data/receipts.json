@@ -1090,5 +1090,17 @@
       "record_date": "2026-12-15",
       "place": "46 km ENE of Ossora, Russia"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-16T05:52:42.003Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-16T01:00:48.563Z",
+      "normalized_value": 5.7,
+      "unit": "M",
+      "record_date": "2026-12-16",
+      "place": "Bonin Islands, Japan region"
+    }
   }
 ]
