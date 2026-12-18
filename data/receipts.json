@@ -1117,14 +1117,14 @@
   },
   {
     "canonical_kind": "t04_day",
-    "server_created_at": "2026-12-17T17:53:10.991Z",
+    "server_created_at": "2026-12-18T05:08:04.437Z",
     "payload": {
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
-      "source_observed_at": "2026-12-16T21:13:02.197Z",
-      "normalized_value": 5.7,
+      "source_observed_at": "2026-12-18T03:45:23.218Z",
+      "normalized_value": 5.2,
       "unit": "M",
       "record_date": "2026-12-18",
-      "place": "Rat Islands, Aleutian Islands, Alaska"
+      "place": "52 km ENE of Ossora, Russia"
     }
   }
 ]
