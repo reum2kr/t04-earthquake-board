@@ -1141,14 +1141,14 @@
   },
   {
     "canonical_kind": "t04_day",
-    "server_created_at": "2026-12-19T16:56:24.226Z",
+    "server_created_at": "2026-12-20T04:48:46.866Z",
     "payload": {
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
-      "source_observed_at": "2026-12-19T06:03:01.622Z",
-      "normalized_value": 5.7,
+      "source_observed_at": "2026-12-20T01:00:18.662Z",
+      "normalized_value": 5.8,
       "unit": "M",
       "record_date": "2026-12-20",
-      "place": "252 km SE of Masohi, Indonesia"
+      "place": "South Sandwich Islands region"
     }
   }
 ]
