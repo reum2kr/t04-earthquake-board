@@ -1162,5 +1162,17 @@
       "record_date": "2026-12-21",
       "place": "northern Mid-Atlantic Ridge"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-21T21:00:11.996Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-21T12:40:37.432Z",
+      "normalized_value": 5.3,
+      "unit": "M",
+      "record_date": "2026-12-22",
+      "place": "32 km ESE of Erciş, Turkey"
+    }
   }
 ]
