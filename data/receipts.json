@@ -1201,7 +1201,7 @@
   },
   {
     "canonical_kind": "t04_day",
-    "server_created_at": "2026-12-24T18:39:56.203Z",
+    "server_created_at": "2026-12-25T05:48:52.160Z",
     "payload": {
       "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
       "source_observed_at": "2026-12-24T05:55:15.373Z",
