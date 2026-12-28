@@ -2065,18 +2065,18 @@
       "record_id": "t04-usgs-max-mag-24h-2026-12-28",
       "signal_id": "usgs-max-mag-24h",
       "record_date": "2026-12-28",
-      "normalized_value": 5.5,
+      "normalized_value": 5.8,
       "unit": "M",
       "first_fetched_at": "2026-12-27T17:59:41.464Z",
-      "last_fetched_at": "2026-12-27T17:59:41.464Z",
+      "last_fetched_at": "2026-12-28T06:06:22.051Z",
       "reading": {
         "signal_id": "usgs-max-mag-24h",
-        "normalized_value": 5.5,
+        "normalized_value": 5.8,
         "unit": "M",
         "source_name": "USGS Earthquake Hazards Program",
         "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
-        "source_time": "2026-12-26T21:08:37.510Z",
-        "fetched_at": "2026-12-27T17:59:41.464Z",
+        "source_time": "2026-12-27T21:43:33.640Z",
+        "fetched_at": "2026-12-28T06:06:22.051Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-28"
       }
@@ -2084,12 +2084,12 @@
   ],
   "current_reading": {
     "signal_id": "usgs-max-mag-24h",
-    "normalized_value": 5.5,
+    "normalized_value": 5.8,
     "unit": "M",
     "source_name": "USGS Earthquake Hazards Program",
     "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
-    "source_time": "2026-12-26T21:08:37.510Z",
-    "fetched_at": "2026-12-27T17:59:41.464Z",
+    "source_time": "2026-12-27T21:43:33.640Z",
+    "fetched_at": "2026-12-28T06:06:22.051Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-28"
   },
@@ -2097,19 +2097,19 @@
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 0,
+  "last_delta": 0.2999999999999998,
   "last_comparison": {
     "state": "comparable",
-    "direction": "unchanged",
-    "magnitude": 0,
+    "direction": "increase",
+    "magnitude": 0.2999999999999998,
     "unit": "M"
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-27T17:59:41.464Z",
+    "virtual_now": "2026-12-28T06:06:22.051Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 198
+  "sequence": 199
 }
