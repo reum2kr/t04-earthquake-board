@@ -1258,5 +1258,17 @@
       "record_date": "2026-12-29",
       "place": "295 km E of Levuka, Fiji"
     }
+  },
+  {
+    "canonical_kind": "t04_day",
+    "server_created_at": "2026-12-29T19:52:40.946Z",
+    "payload": {
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "source_observed_at": "2026-12-29T13:17:41.976Z",
+      "normalized_value": 5.3,
+      "unit": "M",
+      "record_date": "2026-12-30",
+      "place": "48 km E of ‘Ohonua, Tonga"
+    }
   }
 ]
